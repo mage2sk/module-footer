@@ -6,6 +6,8 @@ The module ships two template sets. The base layout uses vanilla JavaScript temp
 
 Product page: [kishansavaliya.com/magento-2-footer.html](https://kishansavaliya.com/magento-2-footer.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Footer grid with a "Footer Layout" of 2, 3 or 4 columns; each column can be enabled or disabled separately
@@ -234,7 +236,7 @@ The module creates no tables. Saved configuration values under `panth_footer/*` 
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-footer.html](https://kishansavaliya.com/magento-2-footer.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-footer/issues](https://github.com/mage2sk/module-footer/issues)
 
