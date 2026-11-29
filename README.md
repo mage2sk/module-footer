@@ -236,7 +236,7 @@ The module creates no tables. Saved configuration values under `panth_footer/*` 
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-footer.html](https://kishansavaliya.com/magento-2-footer.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-footer/issues](https://github.com/mage2sk/module-footer/issues)
 
