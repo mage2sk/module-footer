@@ -240,6 +240,10 @@ The module creates no tables. Saved configuration values under `panth_footer/*` 
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-footer/issues](https://github.com/mage2sk/module-footer/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) covers installation, checking that the module is active, general settings, configuring each column, social media links, the newsletter section, the back-to-top button, the bottom bar, colour customization and troubleshooting.
